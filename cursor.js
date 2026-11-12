@@ -100,7 +100,7 @@
 /* ---------------------------------------------------------------------------
    Site-wide nav add-on: places "每日導讀 · Daily Reading" (→ /book/) into the
    PSYCHOLOGY dropdown and the mobile menu on every page that loads this file,
-   and removes the old "Clinical Practice" placeholder. Idempotent and safe:
+   keeping "Clinical Practice" so the menu matches the 每日導讀 pages. Idempotent and safe:
    it never adds a duplicate, and runs on both desktop and mobile (this is a
    separate block from the cursor code above, which exits early on touch).
 --------------------------------------------------------------------------- */
@@ -110,11 +110,6 @@
       // --- desktop dropdown under Psychology ---
       var menu = document.querySelector('.nav-dropdown .nav-dropdown-menu');
       if (menu) {
-        // remove the old "Clinical Practice" item (it just linked back to the page itself)
-        menu.querySelectorAll('li').forEach(function (li) {
-          var a = li.querySelector('a');
-          if (a && /clinical practice|臨床實務/i.test(a.textContent || '')) li.remove();
-        });
         // add the Daily Reading item if it isn't already there
         if (!menu.querySelector('a[href$="book/"]')) {
           var li = document.createElement('li');
@@ -131,6 +126,7 @@
           if (a.getAttribute('href') === 'psychology.html') psychLink = a;
         });
         var mli = document.createElement('li');
+        mli.className = 'mobile-sub-item';
         mli.innerHTML = '<a href="book/" data-en="— Daily Reading 每日導讀" data-zh="— 每日導讀 Daily Reading">— Daily Reading 每日導讀</a>';
         if (psychLink && psychLink.parentNode) {
           psychLink.parentNode.insertAdjacentElement('afterend', mli);
