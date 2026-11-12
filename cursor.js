@@ -116,7 +116,7 @@
           if (a && /clinical practice|臨床實務/i.test(a.textContent || '')) li.remove();
         });
         // add the Daily Reading item if it isn't already there
-        if (!menu.querySelector('a[href="book/"]')) {
+        if (!menu.querySelector('a[href$="book/"]')) {
           var li = document.createElement('li');
           li.innerHTML = '<a href="book/" data-en="Daily Reading · 每日導讀" data-zh="每日導讀 · Daily Reading">Daily Reading · 每日導讀</a>';
           menu.appendChild(li);
@@ -125,7 +125,7 @@
 
       // --- mobile menu ---
       var mobile = document.querySelector('#mobileMenu ul');
-      if (mobile && !mobile.querySelector('a[href="book/"]')) {
+      if (mobile && !mobile.querySelector('a[href$="book/"]')) {
         var psychLink = null;
         mobile.querySelectorAll('a').forEach(function (a) {
           if (a.getAttribute('href') === 'psychology.html') psychLink = a;
