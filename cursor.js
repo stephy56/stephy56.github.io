@@ -143,7 +143,8 @@
     } catch (e) { /* never break the page over a nav tweak */ }
   }
 
-  if (document.readyState === 'loading') {
+  // wait for i18n.js to restore the visitor's language first, or this would reset it to English
+  if (document.readyState !== 'complete') {
     document.addEventListener('DOMContentLoaded', injectBookLink);
   } else {
     injectBookLink();
