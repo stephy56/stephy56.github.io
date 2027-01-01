@@ -1,5 +1,5 @@
-/* Soul Cards invitation (Artsoulogy). Adds the menu link on every page that
-   loads this file, and the welcome pop-up on the homepage. The pop-up shows
+/* Soul Cards invitation (Artsoulogy). Shows the welcome pop-up on the
+   homepage and keeps Soul Cards links in the page language. The pop-up shows
    once per device and stops by itself on POPUP_ENDS. */
 (function () {
   var URL_BASE = 'https://www.artsoulogy.com/soul-cards/';
@@ -9,14 +9,6 @@
   function setLinks() {
     var zh = document.documentElement.lang === 'zh-Hant';
     document.querySelectorAll('[data-soul-cards]').forEach(function (a) { a.href = URL_BASE + '?lang=' + (zh ? 'zh' : 'en'); });
-  }
-
-  function addMenu(list) {
-    if (!list || list.querySelector('[data-soul-cards]')) return;
-    var li = document.createElement('li');
-    li.innerHTML = '<a data-soul-cards target="_blank" rel="noopener" data-en="Soul Cards" data-zh="抽一張牌">Soul Cards</a>';
-    var contact = list.querySelector('a[href$="contact.html"]');
-    list.insertBefore(li, contact ? contact.parentNode : null);
   }
 
   function popup() {
@@ -61,8 +53,6 @@
   }
 
   function init() {
-    addMenu(document.querySelector('.nav-links'));
-    addMenu(document.querySelector('#mobileMenu ul'));
     if (document.querySelector('.home-hero')) popup();
     new MutationObserver(setLinks).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
     if (window.setSiteLang) window.setSiteLang(document.documentElement.lang === 'zh-Hant' ? 'zh' : 'en');
