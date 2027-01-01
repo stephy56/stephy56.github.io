@@ -56,6 +56,12 @@
       b.setAttribute('aria-pressed', b.dataset.lang === lang ? 'true' : 'false');
     });
 
+    // 顯影室 has separate Chinese and English pages
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      var m = a.getAttribute('href').match(/^(\/?darkroom\/)(en\/)?$/);
+      if (m) a.setAttribute('href', m[1] + (lang === 'en' ? 'en/' : ''));
+    });
+
     document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : 'en';
     try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
   }

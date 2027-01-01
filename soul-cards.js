@@ -21,7 +21,7 @@
     pop.innerHTML = '<div class="sc-panel" role="dialog" aria-modal="true" aria-labelledby="sc-title">' +
       '<button type="button" class="sc-x" data-en-aria="Close" data-zh-aria="關閉" aria-label="Close"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>' +
       '<div class="sc-art"><span class="sc-fan">' + img('explorer') + img('witness') + img('mender') + '</span></div>' +
-      '<div class="sc-copy"><h2 id="sc-title" data-en="Come and play. A card is waiting." data-zh-html="來玩吧，<br>有一張牌在等你"></h2>' +
+      '<div class="sc-copy"><p class="sc-brand"><img src="images/artsoulogy-mark.png" alt="" width="225" height="223"><span>Artsoulogy</span></p><h2 id="sc-title" data-en="Come and play. A card is waiting." data-zh-html="來玩吧，<br>有一張牌在等你"></h2>' +
       '<p data-en="Look back at 2026, pick a card, and draw your 2027." data-zh-html="回頭看看 2026，<br>選一張牌，畫下你的 2027。"></p>' +
       '<a class="btn btn-primary btn-arrow sc-go" data-soul-cards target="_blank" rel="noopener" data-en="Pick your card" data-zh="選一張牌"></a>' +
       '<button type="button" class="sc-later" data-en="Maybe later" data-zh="先逛逛網站"></button></div></div>';

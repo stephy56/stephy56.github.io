@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design your own tool | The Darkroom · Stephy Hsu, Art Therapist</title>
+<meta name="description" content="Choose what you’d like to look after and how it should feel, and get a prompt for making a small self-care tool that lives in your phone.">
+<link rel="canonical" href="https://stephyhsu.space/darkroom/en/make-yours.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://stephyhsu.space/darkroom/make-yours.html"><link rel="alternate" hreflang="en" href="https://stephyhsu.space/darkroom/en/make-yours.html"><link rel="alternate" hreflang="x-default" href="https://stephyhsu.space/darkroom/make-yours.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="The Darkroom"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="Design your own tool"><meta property="og:description" content="Choose what you’d like to look after and how it should feel, and get a prompt for making a small self-care tool that lives in your phone."><meta property="og:url" content="https://stephyhsu.space/darkroom/en/make-yours.html"><meta property="og:image" content="https://stephyhsu.space/darkroom/images/walk-final.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@400;500;600&family=Noto+Serif+TC:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="../darkroom.css">
+</head>
+<body>
+
+<nav><div class="container">
+  <a href="/" class="nav-mark"><img src="/images/logo.png" alt="" class="nav-mark-logo"><span>Stephy <em>Hsu</em></span></a>
+  <ul class="nav-links">
+    <li><a href="/">Home</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/artworks.html">Artworks</a></li>
+    <li><a href="/workshops.html">Workshops</a></li>
+    <li><a href="/psychology.html">Psychology</a></li>
+    <li><a href="/darkroom/en/" class="active">Darkroom</a></li>
+    <li><a href="/contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-actions"><div class="lang-toggle" role="group" aria-label="Language"><a href="/darkroom/en/make-yours.html" lang="en" class=active aria-current=true>EN</a><a href="/darkroom/make-yours.html" lang="zh-Hant">中</a></div>
+  <button class="nav-toggle" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
+</div></nav>
+<div class="mobile-menu" id="mobileMenu"><ul>
+  <li><a href="/">Home</a></li><li><a href="/about.html">About</a></li>
+  <li><a href="/artworks.html">Artworks</a></li><li><a href="/workshops.html">Workshops</a></li>
+  <li><a href="/psychology.html">Psychology</a></li><li><a href="/darkroom/en/">Darkroom</a></li><li><a href="/contact.html">Contact</a></li>
+</ul></div>
+
+<main class="view">
+<section><div class="w">
+  <a class="back" href="./">← The Darkroom</a>
+  <div class="mk"><div>
+    <h1>Design your own tool</h1>
+    <p class="lead">Choose what you need right now. You can change it any time.</p>
+    <div class="q"><h2>What would you like to look after?</h2><div class="chips" id="mNeed"><button type="button" id="mNeed0" data-v="Can’t settle at night" aria-pressed="true">Can’t settle at night</button><button type="button" id="mNeed1" data-v="Feelings come too fast" aria-pressed="false">Feelings come too fast</button><button type="button" id="mNeed2" data-v="Life after the baby" aria-pressed="false">Life after the baby</button><button type="button" id="mNeed3" data-v="Anxiety in relationships" aria-pressed="false">Anxiety in relationships</button><button type="button" id="mNeed4" data-v="Knowing myself better" aria-pressed="false">Knowing myself better</button></div></div>
+    <div class="q"><h2>What goes inside? Choose as many as you like</h2><div class="chips" id="mTool"><button type="button" id="mTool0" data-v="Mood print" aria-pressed="true">Mood print</button><button type="button" id="mTool1" data-v="Breathing" aria-pressed="true">Breathing</button><button type="button" id="mTool2" data-v="One-line diary" aria-pressed="false">One-line diary</button><button type="button" id="mTool3" data-v="Comfort card" aria-pressed="true">Comfort card</button><button type="button" id="mTool4" data-v="Weekly look back" aria-pressed="false">Weekly look back</button></div></div>
+    <div class="q"><h2>What should it feel like?</h2><div class="chips" id="mStyle"><button type="button" id="mStyle0" data-v="Surreal dream" aria-pressed="true">Surreal dream</button><button type="button" id="mStyle1" data-v="Quiet and minimal" aria-pressed="false">Quiet and minimal</button><button type="button" id="mStyle2" data-v="Warm and hand-drawn" aria-pressed="false">Warm and hand-drawn</button></div></div>
+    <div class="q"><h2>How long each day?</h2><div class="chips" id="mTime"><button type="button" id="mTime0" data-v="2 minutes" aria-pressed="false">2 minutes</button><button type="button" id="mTime1" data-v="5 minutes" aria-pressed="true">5 minutes</button><button type="button" id="mTime2" data-v="10 minutes" aria-pressed="false">10 minutes</button></div></div>
+  </div><div class="phone" id="phoneB" aria-label="Preview of your tool" style="--pb: #171d45; --pt: #f5f3ef; --pc: #2b3168;"><svg viewBox="0 20 200 150" role="img" aria-hidden="true"><defs><linearGradient id="g7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#102B53"></stop><stop offset="1" stop-color="#7b6aa0"></stop></linearGradient><clipPath id="c7"><path d="M0 0h200v240H0z"></path></clipPath></defs><g clip-path="url(#c7)"><path fill="url(#g7)" d="M0 0h200v240H0z"></path><circle cx="142" cy="60" r="34" fill="#f2e6cf"></circle><path d="M142 26a34 34 0 0 1 0 68 44 44 0 0 0 0-68z" fill="#d9c3c9"></path><path d="M132 94V68q10-14 20 0v26z" fill="#102B53"></path><path d="M0 190h200v50H0z" fill="#4E7AB1"></path><path d="M0 190q25-9 50 0t50 0 50 0 50 0v10H0z" fill="#7D9FC0"></path><path d="M22 206v-18h22v-19h22v-19h22v-19h22v-19h22V94h22v18h-22v19h-22v19H88v19H66v19H44v18z" fill="#CEB5D4"></path></g></svg><h4>Slower tonight</h4><p>5 minutes is enough today</p><div class="t">Mood print<small>What color is today?</small></div><div class="t">Breathing<small>Breathe with the moon</small></div><div class="t">Comfort card<small>Open when it’s hard</small></div></div></div>
+  <div class="two">
+    <div><h2>Make it yourself</h2><p>Copy the prompt below and paste it into Claude. It will ask you a few questions and then make a first version.</p><button class="btn btn-primary" id="copyP">Copy the prompt</button></div>
+    <div><h2>Make it with me</h2><p>We start with a 15-minute call. You tell me how things have been, and we think about what it could look like.</p><a class="btn btn-secondary" id="mailMake" href="#">Email me to book</a></div>
+  </div>
+  <div class="q"><h2><label for="prompt">Your prompt</label></h2><textarea id="prompt" readonly=""></textarea>
+  <p class="small">Please don’t include real names, medical records or anything private about other people. This is a self-care tool. It can’t replace therapy or emergency help.</p></div>
+</div></section>
+</main>
+
+<section class="book" id="bookBand"><div class="w">
+  <div><h2>Let’s just talk for 15 minutes</h2><p>It’s free, and there’s nothing to prepare. Write and tell me which city you’re in and a few times that work for you. The rest can wait until we talk.</p></div>
+  <div class="act"><a class="btn btn-primary btn-arrow" id="mailBook" href="#">Email me to book</a><div class="addr"><span>starstephy56@gmail.com</span><button id="copyA">Copy address</button></div></div>
+</div></section>
+<footer class="f" id="foot"><div class="w"><span>Stephy Hsu</span><span>ATR-BC #24-538 · LCAT #003071 · RCAT #493-R-26</span></div></footer>
+
+<script src="../darkroom.js"></script>
+<script src="make-yours.js"></script>
+<script src="/cursor.js"></script>
+</body>
+</html>
