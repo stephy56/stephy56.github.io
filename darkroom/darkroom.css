@@ -109,3 +109,6 @@ footer.f{margin:0!important;border:0;background:var(--night);color:#d9dcea;paddi
 @media(min-width:761px){.cat h3{padding-top:8px;line-height:1.35}}
 @media(max-width:760px){.line{gap:44px 16px}.line::after{top:calc(50% + 24px)}.print{padding:6px 6px 10px}.print b{font-size:.86rem;margin-top:8px}.cat h3{margin-bottom:4px}.mk{gap:44px}.hear{gap:14px}.hear a{min-height:0}.start .w,.own .w{gap:40px}}
 @media(max-width:360px){.line{gap:44px 12px}.print b{font-size:.78rem}}
+nav a{white-space:nowrap}
+@media(max-width:1240px){.nav-links{gap:1.25rem;font-size:.82rem;letter-spacing:.04em}.nav-links a{letter-spacing:.04em}}
+@media(max-width:1120px){nav .nav-links{display:none}nav .nav-toggle{display:flex}}
