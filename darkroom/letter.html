@@ -6,6 +6,7 @@
 <title>沒有拆開的信｜顯影室 · 藝術治療師徐一瑄 Stephy Hsu</title>
 <meta name="description" content="半夜，有人從門縫底下塞進一封信。走完十站，你的選擇會合成一幅只屬於你的畫。取材自榮格取向藝術治療的互動故事。">
 <link rel="canonical" href="https://stephyhsu.space/darkroom/letter.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://stephyhsu.space/darkroom/letter.html"><link rel="alternate" hreflang="en" href="https://stephyhsu.space/darkroom/letter-en.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="顯影室 The Darkroom"><meta property="og:locale" content="zh_TW">
 <meta property="og:title" content="沒有拆開的信"><meta property="og:description" content="半夜，有人從門縫底下塞進一封信。走完十站，你的選擇會合成一幅只屬於你的畫。取材自榮格取向藝術治療的互動故事。"><meta property="og:url" content="https://stephyhsu.space/darkroom/letter.html"><meta property="og:image" content="https://stephyhsu.space/darkroom/images/walk-final.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -59,11 +60,11 @@ details{font-size:16px;border-top:1px solid;padding-top:10px}summary{cursor:poin
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{background:#0000002e;border:1.5px solid transparent;border-radius:99px;padding:8px 16px;font:400 19px/1.4 var(--kai)}.day .chips button{background:#ffffff73}.chips button:hover{border-color:var(--ink)}.chips [aria-pressed=true]{background:var(--lit);color:var(--on)}
 .gate{display:grid;grid-template-columns:92px 1fr;gap:20px;align-items:center}.gate svg{width:100%}.big{font:700 30px/1.35 var(--kai);overflow-wrap:anywhere}
 dl{margin:0;display:grid;gap:16px}dt{font:700 22px var(--kai)}dd{margin:0;max-width:36em}ul{margin:0;padding-left:1.2em;display:grid;gap:8px}
-@media(max-width:600px){header{flex-wrap:wrap}#way{order:9;flex-basis:100%}#home{margin-right:auto}#home[hidden]+#way+#lang{margin-left:auto}}
+@media(max-width:600px){header{flex-wrap:wrap}#way{order:9;flex-basis:100%}#home{margin-right:auto}#home[hidden]{display:block!important;visibility:hidden;width:0;padding:0}}
 .near{width:100%;height:auto;display:block;border-radius:3px}canvas{-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}button{touch-action:manipulation}
 @media(max-width:360px){.sky small{font-size:13px}.sky button{padding-inline:2px}}
 </style>
-<header><a class="link" href="./" style="display:inline-flex;align-items:center;min-height:44px;color:inherit">顯影室</a><button class="link" id="home" hidden>回到開頭</button><ol id="way" aria-label="十站"></ol><button class="link" id="lang">简体</button><button class="link" id="pause">歇一下</button></header>
+<header><a class="link" href="./" style="display:inline-flex;align-items:center;min-height:44px;color:inherit">顯影室</a><button class="link" id="home" hidden>回到開頭</button><ol id="way" aria-label="十站"></ol><a class="link" href="letter-en.html" lang="en" style="display:inline-flex;align-items:center;min-height:44px;color:inherit" aria-label="English version">EN</a><button class="link" id="lang">简体</button><button class="link" id="pause">歇一下</button></header>
 <main id="main" tabindex="-1" style="outline:none"><div class="page"><div class="pic"></div><div class="stack"><h1>沒有拆開的信</h1><p>半夜，有人從門縫底下塞進一封信。</p></div></div></main>
 <style>
 footer{max-width:1180px;margin:auto;padding:20px 16px 40px;font-size:14px;line-height:1.7}footer p{max-width:60em}
@@ -77,7 +78,7 @@ dialog{border:0;border-radius:8px;padding:24px;max-width:min(430px,calc(100vw - 
 .paper pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.8 inherit;font-family:inherit;border-top:1px dashed;padding-top:14px}
 .chk{display:flex;gap:10px;align-items:center;min-height:44px}.chk input{width:22px;height:22px;accent-color:#7a2230}
 </style>
-<footer><p>你寫的和畫的只存在這個瀏覽器裡，不會自動傳給任何人。只有你自己寄出信，Stephy 才看得到。</p><p>這是一段自我探索的故事，不是心理測驗，也不能代替診斷或治療。概念取自 Stephy 導讀 Nora Swan-Foster《榮格取向藝術治療》（丁凡譯）的講稿，以及她的每日導讀《萬有引力與信念創造實相》；故事、畫面與提問為延伸創作。</p></footer>
+<footer><p>你寫的和畫的只存在這個瀏覽器裡，不會自動傳給任何人。只有你自己寄出信，Stephy 才看得到。</p><p>這是一段自我探索的故事，不是心理測驗，也不能代替診斷或治療。</p></footer>
 <dialog id="shot" aria-label="你的畫"><div class="stack" style="gap:12px"><img id="shotimg" alt="可以儲存的圖片" style="width:100%;max-height:56vh;object-fit:contain;display:block;-webkit-touch-callout:default"><p>用手機的話，長按圖片就能存到相簿。</p><p id="smsg" role="status" style="font-size:15px"></p><div class="row"><button class="go" id="dlb">下載</button><button class="ghost" id="shareb" hidden>分享或存到相簿</button><button class="link" id="shotx">關閉</button></div></div></dialog>
 <dialog id="rest" aria-labelledby="rt"><div class="stack"><h3 id="rt">先停在這裡</h3><div class="breath" aria-hidden="true"></div>
 <p>圓變大時吸氣，變小時慢慢吐氣。感覺腳踩著地，說出眼前看得到的五樣東西。</p><p>路會留著。想回來的時候，它還在同一個地方。</p>
