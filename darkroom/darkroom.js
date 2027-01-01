@@ -9,5 +9,7 @@ const copy=(b,t,fb)=>navigator.clipboard.writeText(t).then(()=>{const o=b.textCo
 $('mailBook').href=mail(EN?'Booking a free 15-minute call':'預約 15 分鐘免費通話',BODYTXT);
 $('copyA').onclick=e=>copy(e.target,MAIL);
 $('menuBtn').onclick=()=>{const o=$('mobileMenu').classList.toggle('open');$('menuBtn').classList.toggle('open',o);$('menuBtn').setAttribute('aria-expanded',o)};
+// newest 每日導讀: read only the end of the file, where the latest day is
+if($('dayNow'))fetch('/book/data/reviews.json',{headers:{Range:'bytes=-40000'}}).then(r=>r.text()).then(t=>{const m=[...t.matchAll(/"day":\s*(\d+),\s*"start":\s*\d+,\s*"end":\s*\d+,\s*"date":\s*"[^"]*",\s*"theme":\s*"([^"\\]+)"/g)].pop();if(m)$('dayNow').textContent=EN?`Day ${m[1]}: ${m[2]} (in Chinese)`:`第 ${m[1]} 天：${m[2]}`}).catch(()=>{});
 window.darkroom={$,mail,BODYTXT,copy};
 }

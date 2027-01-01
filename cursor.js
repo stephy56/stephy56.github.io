@@ -108,7 +108,7 @@
   function injectBookLink() {
     try {
       // --- desktop dropdown under Psychology ---
-      var menu = document.querySelector('.nav-dropdown .nav-dropdown-menu');
+      var menu = document.querySelector('.nav-dropdown:not(.nav-darkroom) .nav-dropdown-menu');
       if (menu) {
         // add the Daily Reading item if it isn't already there
         if (!menu.querySelector('a[href$="book/"]')) {
@@ -123,7 +123,7 @@
       if (mobile && !mobile.querySelector('a[href$="book/"]')) {
         var psychLink = null;
         mobile.querySelectorAll('a').forEach(function (a) {
-          if (a.getAttribute('href') === 'psychology.html') psychLink = a;
+          if (/(^|\/)psychology\.html$/.test(a.getAttribute('href') || '')) psychLink = a;
         });
         var mli = document.createElement('li');
         mli.className = 'mobile-sub-item';

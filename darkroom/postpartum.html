@@ -14,7 +14,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "產後，覺得不像自己的時候", "description": "大家都在看寶寶，很少有人問：「那你呢？」你可能很愛這個孩子，同時也很想念以前的自己。這兩件事可以同時是真的。", "inLanguage": "zh-Hant", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "author": {"@type": "Person", "name": "Stephy Hsu 徐一瑄", "url": "https://stephyhsu.space/about.html", "jobTitle": "Art Therapist", "hasCredential": ["ATR-BC", "LCAT", "RCAT"]}, "image": "https://stephyhsu.space/darkroom/images/walk-final.jpg", "mainEntityOfPage": "https://stephyhsu.space/darkroom/postpartum.html"}</script>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@400;500;600&family=Noto+Serif+TC:wght@300;400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
-<link rel="stylesheet" href="darkroom.css?v=3">
+<link rel="stylesheet" href="darkroom.css?v=4">
 </head>
 <body>
 
@@ -26,7 +26,7 @@
     <li><a href="/artworks.html">作品</a></li>
     <li><a href="/workshops.html">工作坊</a></li>
     <li><a href="/psychology.html">心理治療</a></li>
-    <li><a href="/darkroom/" class="active">顯影室</a></li>
+    <!--dk--><li class="nav-dropdown nav-darkroom"><a href="/darkroom/" class="active">顯影室</a><ul class="nav-dropdown-menu"><li><a href="/darkroom/">顯影室首頁</a></li><li><a href="/darkroom/notes.html">心理學筆記</a></li><li><a href="/darkroom/articles.html" class="active">文章與練習</a></li></ul></li><!--/dk-->
     <li><a href="/contact.html">聯繫</a></li>
   </ul>
   <div class="nav-actions"><div class="lang-toggle" role="group" aria-label="Language"><a href="/darkroom/en/postpartum.html" lang="en">EN</a><a href="/darkroom/postpartum.html" lang="zh-Hant" class=active aria-current=true>中</a></div>
@@ -35,12 +35,12 @@
 <div class="mobile-menu" id="mobileMenu"><ul>
   <li><a href="/">首頁</a></li><li><a href="/about.html">關於</a></li>
   <li><a href="/artworks.html">作品</a></li><li><a href="/workshops.html">工作坊</a></li>
-  <li><a href="/psychology.html">心理治療</a></li><li><a href="/darkroom/">顯影室</a></li><li><a href="/contact.html">聯繫</a></li>
+  <li><a href="/psychology.html">心理治療</a></li><!--dm--><li class="has-sub"><a href="/darkroom/">顯影室</a><button type="button" class="sub-toggle" aria-expanded="false" aria-label="展開顯影室選單" onclick="var l=this.closest('li'),o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)"></button><ul><li><a href="/darkroom/">顯影室首頁</a></li><li><a href="/darkroom/notes.html">心理學筆記</a></li><li><a href="/darkroom/articles.html" class="active">文章與練習</a></li></ul></li><!--/dm--><li><a href="/contact.html">聯繫</a></li>
 </ul></div>
 
 <main class="view">
 <section><article class="w art">
-  <a class="back" href="./#handbook">← 情緒練習手冊</a>
+  <a class="back" href="articles.html#handbook">← 情緒練習手冊</a>
   <h1>產後，覺得不像自己的時候</h1>
   <p class="small">徐一瑄 Stephy Hsu · <time datetime="2027-01-01">2027 年 1 月 1 日</time></p>
   <p>大家都在看寶寶，很少有人問：「那你呢？」你可能很愛這個孩子，同時也很想念以前的自己。這兩件事可以同時是真的。</p>
@@ -67,7 +67,7 @@
 </div></section>
 <footer class="f" id="foot"><div class="w"><span>Stephy Hsu · 徐一瑄</span><span>ATR-BC #24-538 · LCAT #003071 · RCAT #493-R-26</span></div></footer>
 
-<script src="darkroom.js"></script>
+<script src="darkroom.js?v=4"></script>
 <script src="/cursor.js"></script>
 </body>
 </html>

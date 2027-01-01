@@ -58,8 +58,8 @@
 
     // 顯影室 has separate Chinese and English pages
     document.querySelectorAll('a[href]').forEach(function (a) {
-      var m = a.getAttribute('href').match(/^(\/?darkroom\/)(en\/)?$/);
-      if (m) a.setAttribute('href', m[1] + (lang === 'en' ? 'en/' : ''));
+      var m = a.getAttribute('href').match(/^(\/?darkroom\/)(en\/)?((?:notes|articles)[\w-]*\.html)?$/);
+      if (m) a.setAttribute('href', m[1] + (lang === 'en' ? 'en/' : '') + (m[3] || ''));
     });
 
     document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : 'en';

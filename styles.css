@@ -2161,3 +2161,16 @@ input, textarea, select { max-width: 100%; }
   nav .nav-links { display: none; }
   nav .nav-toggle { display: flex; }
 }
+
+/* =============== DARKROOM MENU =============== */
+.nav-dropdown:focus-within .nav-dropdown-menu { display: block; }
+.mobile-menu .has-sub { display: grid; grid-template-columns: 1fr 56px; }
+.mobile-menu .has-sub > ul { display: none; grid-column: 1 / -1; gap: 0; margin: 0; padding: 0; list-style: none; }
+.mobile-menu .has-sub.open > ul { display: grid; }
+.mobile-menu .has-sub > ul a { font-size: 1.1rem; padding-left: 1.5rem; }
+.sub-toggle { background: none; border: 0; border-bottom: 1px solid var(--rule-soft, #d9d5cc); cursor: pointer; min-height: 44px; color: inherit; }
+.sub-toggle::before { content: ''; display: block; width: 9px; height: 9px; margin: -5px auto 0; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); transition: transform .2s; }
+.has-sub.open .sub-toggle::before { transform: translateY(5px) rotate(225deg); }
+.mobile-menu.open { max-height: calc(100vh - 60px); max-height: calc(100dvh - 60px); overflow-y: auto; }
+/* menu size */
+.nav-darkroom .nav-dropdown-menu li a { font-size: 0.82rem; letter-spacing: 0.04em; text-transform: none; }

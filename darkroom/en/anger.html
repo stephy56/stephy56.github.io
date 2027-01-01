@@ -14,7 +14,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "When you feel angry", "description": "Maybe you have just said something harsh and already regret it. Maybe you said nothing at all, and washed the dishes very loudly.", "inLanguage": "en", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "author": {"@type": "Person", "name": "Stephy Hsu", "url": "https://stephyhsu.space/about.html", "jobTitle": "Art Therapist", "hasCredential": ["ATR-BC", "LCAT", "RCAT"]}, "image": "https://stephyhsu.space/darkroom/images/walk-final.jpg", "mainEntityOfPage": "https://stephyhsu.space/darkroom/en/anger.html"}</script>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@400;500;600&family=Noto+Serif+TC:wght@300;400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
-<link rel="stylesheet" href="../darkroom.css?v=3">
+<link rel="stylesheet" href="../darkroom.css?v=4">
 </head>
 <body>
 
@@ -26,7 +26,7 @@
     <li><a href="/artworks.html">Artworks</a></li>
     <li><a href="/workshops.html">Workshops</a></li>
     <li><a href="/psychology.html">Psychology</a></li>
-    <li><a href="/darkroom/en/" class="active">Darkroom</a></li>
+    <!--dk--><li class="nav-dropdown nav-darkroom"><a href="/darkroom/en/" class="active">Darkroom</a><ul class="nav-dropdown-menu"><li><a href="/darkroom/en/">Darkroom home</a></li><li><a href="/darkroom/en/notes.html">Psychology notes</a></li><li><a href="/darkroom/en/articles.html" class="active">Articles &amp; exercises</a></li></ul></li><!--/dk-->
     <li><a href="/contact.html">Contact</a></li>
   </ul>
   <div class="nav-actions"><div class="lang-toggle" role="group" aria-label="Language"><a href="/darkroom/en/anger.html" lang="en" class=active aria-current=true>EN</a><a href="/darkroom/anger.html" lang="zh-Hant">中</a></div>
@@ -35,12 +35,12 @@
 <div class="mobile-menu" id="mobileMenu"><ul>
   <li><a href="/">Home</a></li><li><a href="/about.html">About</a></li>
   <li><a href="/artworks.html">Artworks</a></li><li><a href="/workshops.html">Workshops</a></li>
-  <li><a href="/psychology.html">Psychology</a></li><li><a href="/darkroom/en/">Darkroom</a></li><li><a href="/contact.html">Contact</a></li>
+  <li><a href="/psychology.html">Psychology</a></li><!--dm--><li class="has-sub"><a href="/darkroom/en/">Darkroom</a><button type="button" class="sub-toggle" aria-expanded="false" aria-label="Show Darkroom pages" onclick="var l=this.closest('li'),o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)"></button><ul><li><a href="/darkroom/en/">Darkroom home</a></li><li><a href="/darkroom/en/notes.html">Psychology notes</a></li><li><a href="/darkroom/en/articles.html" class="active">Articles &amp; exercises</a></li></ul></li><!--/dm--><li><a href="/contact.html">Contact</a></li>
 </ul></div>
 
 <main class="view">
 <section><article class="w art">
-  <a class="back" href="./#handbook">← Handbooks for hard feelings</a>
+  <a class="back" href="articles.html#handbook">← Handbooks for hard feelings</a>
   <h1>When you feel angry</h1>
   <p class="small">Stephy Hsu · <time datetime="2027-01-01">January 1, 2027</time></p>
   <p>Maybe you have just said something harsh and already regret it. Maybe you said nothing at all, and washed the dishes very loudly.</p>
@@ -67,7 +67,7 @@
 </div></section>
 <footer class="f" id="foot"><div class="w"><span>Stephy Hsu</span><span>ATR-BC #24-538 · LCAT #003071 · RCAT #493-R-26</span></div></footer>
 
-<script src="../darkroom.js"></script>
+<script src="../darkroom.js?v=4"></script>
 <script src="/cursor.js"></script>
 </body>
 </html>
