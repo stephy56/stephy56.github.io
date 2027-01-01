@@ -113,7 +113,7 @@
         // add the Daily Reading item if it isn't already there
         if (!menu.querySelector('a[href$="book/"]')) {
           var li = document.createElement('li');
-          li.innerHTML = '<a href="book/" data-en="Daily Reading · 每日導讀" data-zh="每日導讀 · Daily Reading">Daily Reading · 每日導讀</a>';
+          li.innerHTML = '<a href="/book/" data-en="Daily Reading · 每日導讀" data-zh="每日導讀 · Daily Reading">Daily Reading · 每日導讀</a>';
           menu.appendChild(li);
         }
       }
@@ -127,7 +127,7 @@
         });
         var mli = document.createElement('li');
         mli.className = 'mobile-sub-item';
-        mli.innerHTML = '<a href="book/" data-en="— Daily Reading 每日導讀" data-zh="— 每日導讀 Daily Reading">— Daily Reading 每日導讀</a>';
+        mli.innerHTML = '<a href="/book/" data-en="— Daily Reading 每日導讀" data-zh="— 每日導讀 Daily Reading">— Daily Reading 每日導讀</a>';
         if (psychLink && psychLink.parentNode) {
           psychLink.parentNode.insertAdjacentElement('afterend', mli);
         } else {

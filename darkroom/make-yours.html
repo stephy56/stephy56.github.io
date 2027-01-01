@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>設計你的小工具｜顯影室 · 藝術治療師徐一瑄 Stephy Hsu</title>
+<meta name="description" content="選擇你想照顧的事和喜歡的感覺，組合出一段 prompt，做一個放在手機裡的自我照顧小工具。">
+<link rel="canonical" href="https://stephyhsu.space/darkroom/make-yours.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="顯影室 The Darkroom"><meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="設計你的小工具"><meta property="og:description" content="選擇你想照顧的事和喜歡的感覺，組合出一段 prompt，做一個放在手機裡的自我照顧小工具。"><meta property="og:url" content="https://stephyhsu.space/darkroom/make-yours.html"><meta property="og:image" content="https://stephyhsu.space/darkroom/images/walk-final.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@400;500;600&family=Noto+Serif+TC:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="darkroom.css">
+</head>
+<body>
+
+<nav><div class="container">
+  <a href="/" class="nav-mark"><img src="/images/logo.png" alt="" class="nav-mark-logo"><span>Stephy <em>Hsu</em></span></a>
+  <ul class="nav-links">
+    <li><a href="/">首頁</a></li>
+    <li><a href="/about.html">關於</a></li>
+    <li><a href="/artworks.html">作品</a></li>
+    <li><a href="/workshops.html">工作坊</a></li>
+    <li><a href="/psychology.html">心理治療</a></li>
+    <li><a href="/darkroom/" class="active">顯影室</a></li>
+    <li><a href="/contact.html">聯繫</a></li>
+  </ul>
+  <button class="nav-toggle" id="menuBtn" aria-label="選單" aria-expanded="false"><span></span><span></span><span></span></button>
+</div></nav>
+<div class="mobile-menu" id="mobileMenu"><ul>
+  <li><a href="/">首頁</a></li><li><a href="/about.html">關於</a></li>
+  <li><a href="/artworks.html">作品</a></li><li><a href="/workshops.html">工作坊</a></li>
+  <li><a href="/psychology.html">心理治療</a></li><li><a href="/darkroom/">顯影室</a></li><li><a href="/contact.html">聯繫</a></li>
+</ul></div>
+
+<main class="view">
+<section><div class="w">
+  <a class="back" href="./">← 顯影室</a>
+  <div class="mk"><div>
+    <h1>設計你的小工具</h1>
+    <p class="lead">選你現在需要的就好，之後隨時可以換。</p>
+    <div class="q"><h2>你想照顧什麼？</h2><div class="chips" id="mNeed"><button type="button" id="mNeed0" data-v="睡前靜不下來" aria-pressed="true">睡前靜不下來</button><button type="button" id="mNeed1" data-v="情緒來得太快" aria-pressed="false">情緒來得太快</button><button type="button" id="mNeed2" data-v="產後的日子" aria-pressed="false">產後的日子</button><button type="button" id="mNeed3" data-v="關係裡的焦慮" aria-pressed="false">關係裡的焦慮</button><button type="button" id="mNeed4" data-v="想更認識自己" aria-pressed="false">想更認識自己</button></div></div>
+    <div class="q"><h2>裡面要放什麼？可以多選</h2><div class="chips" id="mTool"><button type="button" id="mTool0" data-v="心情顯影" aria-pressed="true">心情顯影</button><button type="button" id="mTool1" data-v="呼吸練習" aria-pressed="true">呼吸練習</button><button type="button" id="mTool2" data-v="一句話日記" aria-pressed="false">一句話日記</button><button type="button" id="mTool3" data-v="安撫卡" aria-pressed="true">安撫卡</button><button type="button" id="mTool4" data-v="每週回顧" aria-pressed="false">每週回顧</button></div></div>
+    <div class="q"><h2>你喜歡哪種感覺？</h2><div class="chips" id="mStyle"><button type="button" id="mStyle0" data-v="超現實夢境" aria-pressed="true">超現實夢境</button><button type="button" id="mStyle1" data-v="安靜極簡" aria-pressed="false">安靜極簡</button><button type="button" id="mStyle2" data-v="手繪溫暖" aria-pressed="false">手繪溫暖</button></div></div>
+    <div class="q"><h2>每天想花多久？</h2><div class="chips" id="mTime"><button type="button" id="mTime0" data-v="2 分鐘" aria-pressed="false">2 分鐘</button><button type="button" id="mTime1" data-v="5 分鐘" aria-pressed="true">5 分鐘</button><button type="button" id="mTime2" data-v="10 分鐘" aria-pressed="false">10 分鐘</button></div></div>
+  </div><div class="phone" id="phoneB" aria-label="你的小工具示意畫面" style="--pb: #171d45; --pt: #f5f3ef; --pc: #2b3168;"><svg viewBox="0 20 200 150" role="img" aria-hidden="true"><defs><linearGradient id="g7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#102B53"></stop><stop offset="1" stop-color="#7b6aa0"></stop></linearGradient><clipPath id="c7"><path d="M0 0h200v240H0z"></path></clipPath></defs><g clip-path="url(#c7)"><path fill="url(#g7)" d="M0 0h200v240H0z"></path><circle cx="142" cy="60" r="34" fill="#f2e6cf"></circle><path d="M142 26a34 34 0 0 1 0 68 44 44 0 0 0 0-68z" fill="#d9c3c9"></path><path d="M132 94V68q10-14 20 0v26z" fill="#102B53"></path><path d="M0 190h200v50H0z" fill="#4E7AB1"></path><path d="M0 190q25-9 50 0t50 0 50 0 50 0v10H0z" fill="#7D9FC0"></path><path d="M22 206v-18h22v-19h22v-19h22v-19h22v-19h22V94h22v18h-22v19h-22v19H88v19H66v19H44v18z" fill="#CEB5D4"></path></g></svg><h4>今晚，慢一點</h4><p>今天，5 分鐘就好</p><div class="t">心情顯影<small>今天是什麼顏色？</small></div><div class="t">呼吸練習<small>跟著月亮呼吸</small></div><div class="t">安撫卡<small>難受時翻開</small></div></div></div>
+  <div class="two">
+    <div><h2>自己做</h2><p>複製下面的 prompt，貼到 Claude，它會先問你幾個問題，再做出第一版。</p><button class="btn btn-primary" id="copyP">複製 prompt</button></div>
+    <div><h2>和我一起做</h2><p>我們先聊 15 分鐘。你說說最近怎麼了，我們再想想它可以長什麼樣子。</p><a class="btn btn-secondary" id="mailMake" href="mailto:starstephy56@gmail.com?subject=%E6%83%B3%E4%B8%80%E8%B5%B7%E5%81%9A%E6%88%91%E7%9A%84%E5%B0%8F%E5%B7%A5%E5%85%B7%EF%BD%9C%E9%A0%90%E7%B4%84%2015%20%E5%88%86%E9%90%98%E5%85%8D%E8%B2%BB%E9%80%9A%E8%A9%B1&amp;body=%E4%BD%A0%E5%A5%BD%20Stephy%EF%BC%8C%0A%0A%E6%88%91%E6%83%B3%E9%A0%90%E7%B4%84%2015%20%E5%88%86%E9%90%98%E5%85%8D%E8%B2%BB%E9%80%9A%E8%A9%B1%E3%80%82%0A%0A%E6%88%91%E7%9A%84%E5%90%8D%E5%AD%97%EF%BC%9A%0A%E6%88%91%E6%89%80%E5%9C%A8%E7%9A%84%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%96%B9%E4%BE%BF%E7%9A%84%E6%99%82%E9%96%93%EF%BC%88%E5%85%A9%E4%B8%89%E5%80%8B%EF%BC%89%EF%BC%9A%0A%E6%83%B3%E7%94%A8%E7%9A%84%E8%AA%9E%E8%A8%80%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%8FEnglish%EF%BC%89%EF%BC%9A%0A%E6%83%B3%E8%81%8A%E7%9A%84%E6%96%B9%E5%90%91%EF%BC%88%E4%B8%80%E5%8F%A5%E8%A9%B1%E5%B0%B1%E5%A5%BD%EF%BC%89%EF%BC%9A%0A%0A%E6%88%91%E9%81%B8%E7%9A%84%E6%96%B9%E5%90%91%EF%BC%9A%E7%9D%A1%E5%89%8D%E9%9D%9C%E4%B8%8D%E4%B8%8B%E4%BE%86%E3%80%81%E5%BF%83%E6%83%85%E9%A1%AF%E5%BD%B1%E3%80%81%E5%91%BC%E5%90%B8%E7%B7%B4%E7%BF%92%E3%80%81%E5%AE%89%E6%92%AB%E5%8D%A1%E3%80%81%E8%B6%85%E7%8F%BE%E5%AF%A6%E5%A4%A2%E5%A2%83%0A">寄信約時間</a></div>
+  </div>
+  <div class="q"><h2><label for="prompt">你的 prompt</label></h2><textarea id="prompt" readonly=""></textarea>
+  <p class="small">請不要在裡面寫真實姓名、病歷或別人的隱私。這是自我照顧的小工具，不能代替治療或緊急協助。</p></div>
+</div></section>
+</main>
+
+<section class="book" id="bookBand"><div class="w">
+  <div><h2>先聊 15 分鐘就好</h2><p>免費，也不用準備什麼。寫信告訴我你在哪個城市、哪幾個時間方便，其他的等通話再慢慢說。</p></div>
+  <div class="act"><a class="btn btn-primary btn-arrow" id="mailBook" href="#">寄信約時間</a><div class="addr"><span>starstephy56@gmail.com</span><button id="copyA">複製信箱</button></div></div>
+</div></section>
+<footer class="f" id="foot"><div class="w"><span>Stephy Hsu · 徐一瑄</span><span>ATR-BC #24-538 · LCAT #003071 · RCAT #493-R-26</span></div></footer>
+
+<script src="darkroom.js"></script>
+<script src="make-yours.js"></script>
+<script src="/cursor.js"></script>
+</body>
+</html>

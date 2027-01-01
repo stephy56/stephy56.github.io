@@ -2154,3 +2154,10 @@ footer .footer-counter img {
 /* Prevent horizontal overflow from any wide content */
 img, svg, video, iframe, canvas { max-width: 100%; }
 input, textarea, select { max-width: 100%; }
+
+/* Seven menu items do not fit beside the name on small laptops and tablets:
+   use the folding menu up to this width */
+@media (max-width: 1020px) {
+  nav .nav-links { display: none; }
+  nav .nav-toggle { display: flex; }
+}
