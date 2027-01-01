@@ -19,6 +19,9 @@
 .sc-pop :focus-visible,.sc-band :focus-visible{outline:3px solid var(--lavender-deep);outline-offset:3px}
 .sc-band{background:#1b2552;color:#f5f3ef;overflow:hidden;padding:5rem 0}
 .sc-band .container{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4rem;align-items:center}
+.sc-brand{display:inline-flex;align-items:center;gap:.75rem;margin-bottom:1.8rem;color:#fff;text-decoration:none;font:600 1.55rem/1 'Fraunces',serif;letter-spacing:-.01em}
+.sc-brand img{width:54px;height:auto;display:block}
+.sc-brand:hover{color:var(--lavender)}
 .sc-band h2{font-family:'Fraunces','Noto Serif TC',serif;font-weight:300;font-size:clamp(2.1rem,4.2vw,3.3rem);line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
 .sc-band p{margin:1.3rem 0 2rem;max-width:46ch;font-size:1.05rem;line-height:1.75;color:#d3d3e6}
 .sc-band .btn{background:var(--lavender);color:var(--space-cadet)}
