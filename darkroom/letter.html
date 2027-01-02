@@ -311,7 +311,7 @@ const cover=()=>`<div class="page"><div class="pic"><img alt="半夜的房間，
 <div class="story"><p>半夜，有人從門縫底下塞進一封信。</p></div>
 <p>這是一段在夢裡走路的故事，一共十站，從半夜走到天亮。每一站先看畫面的一角，再退後一步。故事會停下來等你選一個、填一個詞，第一個跳出來的就好。</p>
 <p>走到最後，你填的詞會變成一首詩，你的選擇會變成一幅只有你有的畫。你也會看見，今晚一直沒跨過去的那扇門，底下是什麼。</p>
-<p>大約 25 分鐘，可以分幾次走。如果今天已經很難受，先照顧自己，改天再來。</p>
+<p>大約 10 分鐘，可以分幾次走。如果今天已經很難受，先照顧自己，改天再來。</p>
 <div class="row"><button class="go" data-go="${started()?'resume':'next'}">${started()?'接著走':'撿起那封信'}</button>${started()?'<button class="link" data-go="wipe">重新走一夜</button>':''}</div></div></div>`;
 function look(i){const c=CROP[i];return `<div class="page"><div class="pic"><img alt="一個抽象的畫面，等你說它是什麼" src="${DIR}c${i}.webp"></div><div class="stack">
 <p>第 ${i+1} 站</p><h2>第一眼，它像什麼？</h2><p>${i?'一樣東西、一個動物、一個地方都可以。':'先別管它是什麼。一樣東西、一個動物、一個地方都可以，沒有標準答案。'}</p>
@@ -337,7 +337,7 @@ function finale(){return `<div class="page"><div class="stack" style="max-width:
 <div id="tools" hidden class="stack" style="gap:12px"><div class="row cols" role="group" aria-label="顏色">${PAL.map((c,k)=>`<button data-col="${c}" aria-label="顏色 ${k+1}" aria-pressed="${pen.c===c}" style="--c:${c}"></button>`).join('')}</div><div class="row"><button class="ghost" data-w="5">細</button><button class="ghost" data-w="12">中</button><button class="ghost" data-w="30">粗</button><button class="ghost" data-go="undo">復原</button></div><p>可以醜，可以亂。畫完按「畫好了」，才能繼續滑動畫面。</p></div><p class="hold">長按圖片，可以直接存下這幅畫。</p><p id="msg" role="status"></p></div>
 <div class="stack"><h2>你今晚寫的詩</h2><div class="poem" data-raw>${poemHTML()}</div>
 <label for="title"><h3>替它取一個名字</h3><input type="text" id="title" data-k="title" maxlength="20" value="${esc(S.title)}"></label>
-<div class="stack" style="gap:8px"><h3 id="fh">看完這幅畫，你有什麼感受？</h3><p>先看著它一分鐘。眼睛最先停在哪裡？身體哪裡有感覺？它讓你想起誰，或想起什麼時候？</p><textarea id="feel" data-k="feel" aria-labelledby="fh" style="min-height:130px" placeholder="想到什麼寫什麼，幾個字也可以">${esc(S.feel)}</textarea><p style="font-size:15px">這段心得會放進最後寫給 Stephy 的信裡，寄出前都可以改。</p></div>
+<div class="stack" style="gap:8px"><h3 id="fh">走完這一路，你在這幅畫裡看見了什麼？</h3><p>先看著它一分鐘，再把它描述給一個沒看過的人聽。裡面有什麼？正在發生什麼事？看見自己走出來的結果，你現在有什麼感覺？</p><textarea id="feel" data-k="feel" aria-labelledby="fh" style="min-height:130px" placeholder="我看見……我覺得……">${esc(S.feel)}</textarea><p style="font-size:15px">這段話會放進最後寫給 Stephy 的信裡，寄出前都可以改。</p></div>
 <p>畫也是你走出來的。天空是你的十種天氣，水裡遇見的人決定了這是哪一種世界，其他的東西，都是你一路上選的、撿到的。就算有人選得和你一模一樣，它們也不會停在同一個地方。</p>
 <div class="row"><button class="go" data-go="next">看看那扇門</button><button class="link" data-go="prev">回到上一站</button></div></div></div>`}
 
@@ -365,7 +365,7 @@ function summary(){const v=i=>{const t=tidy(S.word[i],i);return t?`<b data-raw>$
 <div class="row"><button class="go" data-go="next">寫一封信給 Stephy</button><button class="link" data-go="prev">回去看畫和詩</button><button class="link" data-go="home" style="padding:0">回到最開頭</button></div></div></div>`}
 function journey(){const o=[(S.title.trim()?`《${S.title.trim()}》`:T('今晚的詩')),'',...poem(),'',T('一路上的選擇')];W.forEach((w,i)=>{if(S.pick[i]==null)return;o.push(T(`${i+1}. ${w.t}：${w.a[S.pick[i]]}${S.sky[i]!=null?`（${SKY[S.sky[i]][0]}）`:''}`)+(S.see[i].trim()?T('，第一眼像')+S.see[i].trim():''))});return o.join('\n')}
 const full=()=>S.letter+(S.feel.trim()&&!S.letter.includes(S.feel.trim())?`\n\n${T('看完畫的心得：')}\n${S.feel.trim()}`:'')+(S.att?`\n\n――――――\n${journey()}`:'');
-const draft=()=>{const d=tidy(S.word[0],0),f=S.feel.trim();return T('Stephy 你好：')+'\n\n'+(d?T('今晚我站在一扇門前面，它的名字叫')+`「${d}」。`:T('今晚我站在一扇門前面。'))+'\n\n'+T('看完我的畫，我的感受是：')+'\n'+(f||'')+'\n\n'+T('我還想讓你知道的是：')+'\n\n'};
+const draft=()=>{const d=tidy(S.word[0],0),f=S.feel.trim();return T('Stephy 你好：')+'\n\n'+(d?T('今晚我站在一扇門前面，它的名字叫')+`「${d}」。`:T('今晚我站在一扇門前面。'))+'\n\n'+T('我在畫裡看見的和感覺到的是：')+'\n'+(f||'')+'\n\n'+T('我還想讓你知道的是：')+'\n\n'};
 function write(){if(S.letter==null||S.letter===S.lt)S.letter=S.lt=draft();
 return `<div class="page"><div class="paper"><label for="letter"><span>寫給 Stephy 的信</span><textarea id="letter" data-k="letter">${esc(S.letter)}</textarea></label><pre data-raw id="jr" ${S.att?'':'hidden'}>${esc(journey())}</pre></div>
 <div class="stack"><h2>那張白紙，現在輪到你寫</h2><p>${S.feel.trim()?'你剛才寫的心得已經在信裡了。還想補什麼就補，':'看完那幅畫的感受、想問的事，想到什麼就寫什麼。'}可以很短，刪掉重寫也沒關係。</p>
